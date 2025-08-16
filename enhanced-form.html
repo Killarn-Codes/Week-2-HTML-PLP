@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enhanced Multi-Section Web Page with HTML5 Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+    header, nav, main, footer {
+      max-width: 900px;
+      margin: auto;
+      padding: 1rem;
+    }
+    header {
+      background: #0077cc;
+      color: white;
+      text-align: center;
+    }
+    nav {
+      background: #e6f2ff;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #0077cc;
+    }
+    section {
+      background: white;
+      margin: 1rem 0;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+    legend {
+      font-weight: bold;
+      color: #0077cc;
+    }
+    label {
+      display: block;
+      margin-top: 0.5rem;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.3rem;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    button:hover {
+      background-color: #005fa3;
+    }
+    footer {
+      background: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>My Multi-Section Web Page</h1>
+    <p>Showcasing lists, tables, media, and an HTML5 form</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#lists">Lists</a>
+    <a href="#tables">Tables</a>
+    <a href="#media">Media</a>
+    <a href="#form">Form</a>
+  </nav>
+
+  <main>
+    <!-- Lists Section -->
+    <section id="lists">
+      <h2>My Hobbies</h2>
+      <ul>
+        <li>Hiking</li>
+        <li>Cooking</li>
+        <li>Photography</li>
+      </ul>
+
+      <h3>Steps to Cook Pasta</h3>
+      <ol>
+        <li>Boil water</li>
+        <li>Add pasta and cook for 8 minutes</li>
+        <li>Drain water</li>
+        <li>Add sauce and serve</li>
+      </ol>
+    </section>
+
+    <!-- Table Section -->
+    <section id="tables">
+      <h2>Weekly Schedule</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Activity</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>Work</td>
+            <td>9:00 AM - 5:00 PM</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>Gym</td>
+            <td>6:00 PM - 7:00 PM</td>
+          </tr>
+          <tr>
+            <td>Saturday</td>
+            <td>Photography</td>
+            <td>2:00 PM - 5:00 PM</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media">
+      <h2>Media Gallery</h2>
+      <img src="https://via.placeholder.com/600x300" alt="Sample Image" style="max-width:100%;border-radius:8px;">
+      <h3>My Favorite Song</h3>
+      <audio controls>
+        <source src="sample.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <!-- Form Section -->
+    <section id="form">
+      <h2>Registration Form</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3">
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required autocomplete="email">
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. +254700000000" pattern="^\+?\d{10,15}$" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Account Details</legend>
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username" required minlength="4" maxlength="15">
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required minlength="6">
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+          <label for="country">Country:</label>
+          <select id="country" name="country" required>
+            <option value="">-- Select Country --</option>
+            <option value="Kenya">Kenya</option>
+            <option value="USA">USA</option>
+            <option value="UK">United Kingdom</option>
+          </select>
+
+          <label>Subscribe to Newsletter:</label>
+          <input type="radio" id="yes" name="newsletter" value="Yes" required>
+          <label for="yes">Yes</label>
+          <input type="radio" id="no" name="newsletter" value="No">
+          <label for="no">No</label>
+
+          <label for="bio">Short Bio:</label>
+          <textarea id="bio" name="bio" placeholder="Tell us about yourself" rows="4" required></textarea>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Multi-Section Web Page Example</p>
+  </footer>
+</body>
+</html>
